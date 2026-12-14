@@ -1,0 +1,20 @@
+type: hyperskill
+title: Desktop Connect Four
+language: English
+summary: "<p>Tired of playing Tic-Tac-Toe? Want something a little more challenging?\
+  \ Connect Four is a great game that fuses the complexity of a larger game board\
+  \ and the need to line up more pieces. In this project, you will create a version\
+  \ of the game with a graphical user interface that you can run on your computer.<strong>\
+  \ </strong>You will practice concepts frequently tested in technical interviews\
+  \ at top tech companies.</p>"
+programming_language: Java
+programming_language_version: 11
+content:
+  - Desktop Connect Four
+additional_files:
+  - name: build.gradle
+    visible: true
+  - name: settings.gradle
+    visible: true
+mode: Study
+yaml_version: 5
